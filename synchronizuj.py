@@ -22,6 +22,7 @@ from pathlib import Path
 import kontrola_publikacji as pages
 from buduj_katalog import checksum, load_books, write_site
 from oczekujace_katalog import checksum_waiting, latest_waiting, write_waiting_site
+from zakup_katalog import checksum_purchase, latest_purchase, write_purchase_site
 
 ROOT = Path(__file__).resolve().parent
 SETTINGS = ROOT / 'ustawienia.json'
@@ -112,7 +113,7 @@ def main() -> None:
     settings=json.loads(SETTINGS.read_text(encoding='utf-8'))
     folder=Path(settings['folder_pobierania'])
     expected_repo=str(settings['repozytorium_https'])
-    log('Rozpoczynam JEDNO sprawdzenie dwóch kolekcji po zalogowaniu do Windows.')
+    log('Rozpoczynam JEDNO sprawdzenie trzech kolekcji po zalogowaniu do Windows.')
     check_repository(expected_repo)
     pages.prepare(git,log)
     old=json.loads(STATE.read_text(encoding='utf-8')) if STATE.exists() else {}
@@ -153,6 +154,22 @@ def main() -> None:
             waiting_hash=new_waiting_hash
         log('Oczekujące: '+waiting_source.name+' ('+str(len(waiting_books))+' książek).')
 
+    purchase=latest_purchase(folder,log)
+    purchase_changed=False
+    if purchase is None:
+        log('Zakup: brak poprawnego eksportu; zachowuję opublikowany zbiór.')
+    else:
+        purchase_source,purchase_books,purchase_mtime=purchase
+        purchase_hash=checksum_purchase(purchase_books)
+        purchase_changed=(old.get('purchase_checksum')!=purchase_hash or not (ROOT/'docs/zakup-data.js').exists())
+        if purchase_changed and old.get('purchase_source_mtime_ns') and purchase_mtime<int(old['purchase_source_mtime_ns']):
+            log('Zakup: zapis starszy od ostatnio wysłanego; nie cofam danych.')
+            purchase_changed=False
+        log('Zakup: '+purchase_source.name+' ('+str(len(purchase_books))+' książek).')
+    if purchase_changed:
+        write_purchase_site(purchase_books,purchase_source.name,purchase_mtime/1e9)
+        log('Przebudowano katalog oczekujących na zakup.')
+
     if listened_changed:
         write_site(books,source.name,mtime_ns/1e9)
         log('Przebudowano katalog przesłuchanych.')
@@ -160,12 +177,12 @@ def main() -> None:
         write_waiting_site(waiting_books,waiting_source.name,waiting_mtime/1e9)
         log('Przebudowano katalog oczekujących.')
 
-    if listened_changed or waiting_changed or not (ROOT/pages.MARKER).exists():
+    if listened_changed or waiting_changed or purchase_changed or not (ROOT/pages.MARKER).exists():
         pages.new_marker(pages.sha(git,'HEAD'))
 
     # Zatwierdzamy wyłącznie publiczne elementy strony i skrypty automatu.
-    git('add','--all','--','docs','synchronizuj.py','oczekujace_katalog.py','kontrola_publikacji.py')
-    diff=git('diff','--cached','--quiet','--','docs','synchronizuj.py','oczekujace_katalog.py','kontrola_publikacji.py',check=False)
+    git('add','--all','--','docs','synchronizuj.py','oczekujace_katalog.py','kontrola_publikacji.py','zakup_katalog.py')
+    diff=git('diff','--cached','--quiet','--','docs','synchronizuj.py','oczekujace_katalog.py','kontrola_publikacji.py','zakup_katalog.py',check=False)
     if diff.returncode==1:
         git('commit','-m','Pergamin Kronika - aktualizacja katalogow audiobookow')
         log('Zapisano zmiany w Git.')
@@ -187,6 +204,9 @@ def main() -> None:
     if waiting_changed:
         state.update({'waiting_checksum':waiting_hash,'waiting_source_name':waiting_source.name,
                       'waiting_source_mtime_ns':waiting_mtime})
+    if purchase_changed:
+        state.update({'purchase_checksum':purchase_hash,'purchase_source_name':purchase_source.name,
+                      'purchase_source_mtime_ns':purchase_mtime})
     state['synced_at']=datetime.now().isoformat(timespec='seconds')
     STATE.write_text(json.dumps(state,ensure_ascii=False,indent=2),encoding='utf-8')
     pages.monitor(git,log,pushed=pushed)

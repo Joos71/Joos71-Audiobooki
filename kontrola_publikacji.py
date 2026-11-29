@@ -12,7 +12,7 @@ API = 'https://api.github.com/repos/Joos71/Joos71-Audiobooki/actions/runs'
 SITE = 'https://joos71.github.io/Joos71-Audiobooki/'
 CONTROL = ROOT / '.git' / 'pergamin-publikacja.json'
 MARKER = 'docs/pergamin-publication.json'
-DATA = ('docs/data.js', 'docs/oczekujace-data.js')
+DATA = ('docs/data.js', 'docs/oczekujace-data.js', 'docs/zakup-data.js', 'docs/do-zakupu.html')
 STUCK, COOLDOWN, MAX_DAILY = 1800, 1800, 3
 FIRST_DELAY, CHECK_INTERVAL, SESSION_LIMIT = 120, 300, 7200
 
