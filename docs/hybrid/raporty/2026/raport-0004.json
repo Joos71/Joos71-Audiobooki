@@ -1,0 +1,120 @@
+{
+  "schema": "joos71-report-v1",
+  "report_id": "raport-0004",
+  "date": "2026-11-30",
+  "recommendations": [],
+  "purchase_checks": [
+    {
+      "title": "Lot nad kukułczym gniazdem",
+      "author": "Ken Kesey",
+      "checked_at": "2026-11-30",
+      "audioteka": {
+        "status": "unknown",
+        "url": "https://audioteka.com/pl/audiobook/lot-nad-kukulczym-gniazdem/",
+        "price_pln": null,
+        "note": "Sprzeczne kopie karty: starsza (ok. 3 mies.) wskazuje dostęp w Klubie; nowsza (ok. 1 mies.) wskazuje zakup 22,90 PLN. Aktualnego statusu i ceny nie potwierdzono. Sprawdź w aplikacji."
+      },
+      "storytel": {
+        "status": "not_found",
+        "url": "",
+        "note": "Nie odnaleziono dokładnego polskojęzycznego wydania audio w publicznie indeksowanej ofercie Storytel Polska. Nie oznacza pewności braku w katalogu."
+      }
+    },
+    {
+      "title": "Dzień Szakala",
+      "author": "Frederick Forsyth",
+      "checked_at": "2026-11-30",
+      "audioteka": {
+        "status": "paid",
+        "url": "https://audioteka.com/pl/audiobook/dzien-szakala/",
+        "price_pln": 22.9,
+        "note": "Ostatnia zaobserwowana cena zakupu dla klubowicza: 22,90 PLN. Publiczna kopia karty sprzed ok. 2 miesiące; nie jest to potwierdzenie ceny na żywo. Sprawdź w aplikacji przed zakupem."
+      },
+      "storytel": {
+        "status": "not_found",
+        "url": "",
+        "note": "Nie odnaleziono dokładnego polskojęzycznego wydania audio w publicznie indeksowanej ofercie Storytel Polska. Nie oznacza pewności braku w katalogu."
+      }
+    },
+    {
+      "title": "Kredziarz",
+      "author": "C.J. Tudor",
+      "checked_at": "2026-11-30",
+      "audioteka": {
+        "status": "paid",
+        "url": "https://audioteka.com/pl/audiobook/kredziarz/",
+        "price_pln": 22.9,
+        "note": "Ostatnia zaobserwowana cena zakupu dla klubowicza: 22,90 PLN. Publiczna kopia karty sprzed ok. 2 miesiące; nie jest to potwierdzenie ceny na żywo. Sprawdź w aplikacji przed zakupem."
+      },
+      "storytel": {
+        "status": "not_found",
+        "url": "",
+        "note": "Nie odnaleziono dokładnego polskojęzycznego wydania audio w publicznie indeksowanej ofercie Storytel Polska. Nie oznacza pewności braku w katalogu."
+      }
+    },
+    {
+      "title": "Atlas chmur",
+      "author": "David Mitchell",
+      "checked_at": "2026-11-30",
+      "audioteka": {
+        "status": "paid",
+        "url": "https://audioteka.com/pl/audiobook/atlas-chmur/",
+        "price_pln": 22.9,
+        "note": "Ostatnia zaobserwowana cena zakupu dla klubowicza: 22,90 PLN. Publiczna kopia karty sprzed ok. 2 miesiące; nie jest to potwierdzenie ceny na żywo. Sprawdź w aplikacji przed zakupem."
+      },
+      "storytel": {
+        "status": "not_found",
+        "url": "",
+        "note": "Nie odnaleziono dokładnego polskojęzycznego wydania audio w publicznie indeksowanej ofercie Storytel Polska. Nie oznacza pewności braku w katalogu."
+      }
+    },
+    {
+      "title": "Ostatni brzeg",
+      "author": "Nevil Shute",
+      "checked_at": "2026-11-30",
+      "audioteka": {
+        "status": "paid",
+        "url": "https://audioteka.com/pl/audiobook/ostatni-brzeg/",
+        "price_pln": 22.9,
+        "note": "Ostatnia zaobserwowana cena zakupu dla klubowicza: 22,90 PLN. Publiczna kopia karty sprzed ok. 2 miesiące; nie jest to potwierdzenie ceny na żywo. Sprawdź w aplikacji przed zakupem."
+      },
+      "storytel": {
+        "status": "not_found",
+        "url": "",
+        "note": "Nie odnaleziono dokładnego polskojęzycznego wydania audio w publicznie indeksowanej ofercie Storytel Polska. Nie oznacza pewności braku w katalogu."
+      }
+    },
+    {
+      "title": "Wypadek",
+      "author": "Freida McFadden",
+      "checked_at": "2026-11-30",
+      "audioteka": {
+        "status": "paid",
+        "url": "https://audioteka.com/pl/audiobook/wypadek-czwarta-strona/",
+        "price_pln": 22.9,
+        "note": "Ostatnia zaobserwowana cena zakupu dla klubowicza: 22,90 PLN. Publiczna kopia karty sprzed ok. 3 tygodnie; nie jest to potwierdzenie ceny na żywo. Sprawdź w aplikacji przed zakupem."
+      },
+      "storytel": {
+        "status": "not_found",
+        "url": "",
+        "note": "Nie odnaleziono dokładnego polskojęzycznego wydania audio w publicznie indeksowanej ofercie Storytel Polska. Nie oznacza pewności braku w katalogu."
+      }
+    },
+    {
+      "title": "Siedem Mieczy. Księga I",
+      "author": "Anthony Ryan",
+      "checked_at": "2026-11-30",
+      "audioteka": {
+        "status": "paid",
+        "url": "https://audioteka.com/pl/audiobook/siedem-mieczy-opowiesci-z-serii-siedmiu-mieczy-ksiega-1/",
+        "price_pln": 22.9,
+        "note": "Ostatnia zaobserwowana cena zakupu dla klubowicza: 22,90 PLN. Publiczna kopia karty sprzed ok. 3 tygodnie; nie jest to potwierdzenie ceny na żywo. Sprawdź w aplikacji przed zakupem."
+      },
+      "storytel": {
+        "status": "not_found",
+        "url": "",
+        "note": "Nie odnaleziono dokładnego polskojęzycznego wydania audio w publicznie indeksowanej ofercie Storytel Polska. Nie oznacza pewności braku w katalogu."
+      }
+    }
+  ]
+}
