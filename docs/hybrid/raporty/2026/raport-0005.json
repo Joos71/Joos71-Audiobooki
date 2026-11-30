@@ -1,0 +1,376 @@
+{
+  "schema": "joos71-report-v1",
+  "report_id": "raport-0005",
+  "date": "2026-11-30",
+  "recommendations": [
+    {
+      "title": "Kirkor",
+      "author": "Przemysław Kowalewski",
+      "score": 8.9,
+      "feedback": "",
+      "series": "",
+      "platform": "Audioteka Klub",
+      "url": "https://audioteka.com/pl/audiobook/kirkor/",
+      "details": {
+        "genre": "Thriller / kryminał",
+        "description": "Po latach niesłusznie skazany mężczyzna powraca, by rozliczyć dawnych przyjaciół.",
+        "reason": "Motyw zemsty i przeszłości, szybka intryga; kandydat HYBRID.",
+        "narrator": "Filip Kosior",
+        "duration": "8 godz. 11 min",
+        "series_info": "Samodzielna powieść",
+        "lc_rating": null,
+        "lc_votes": null,
+        "audio_rating": 4.6,
+        "audio_votes": null,
+        "audio_rating_note": "Audioteka; publiczne dane z indeksowanych kart/list.",
+        "lc_url": "https://lubimyczytac.pl/ksiazka/5266682/kirkor",
+        "audio_cover_page": "https://audioteka.com/pl/audiobook/kirkor/",
+        "checked_at": "2026-11-30",
+        "source_note": "Publiczna karta wskazuje Klub; dostęp na koncie i bezpośredni adres obrazu niezweryfikowane. Prognoza orientacyjna, z uwzględnieniem dostępnych kryteriów."
+      }
+    },
+    {
+      "title": "INTERITUS. Kronika ginącego świata",
+      "author": "Mariusz Trynka",
+      "score": 8.6,
+      "feedback": "",
+      "series": "INTERITUS",
+      "platform": "Audioteka Klub",
+      "url": "https://audioteka.com/pl/audiobook/interitus-kronika-ginacego-swiata/",
+      "details": {
+        "genre": "Science fiction / katastroficzna",
+        "description": "Cywilizacja zagrożona upadkiem przygotowuje się przez pokolenia do niepewnej przyszłości.",
+        "reason": "Rozmach i przetrwanie; odrębna trylogia od Pamięci genetycznej, mała próba ocen.",
+        "narrator": "Maciej Marcinkowski",
+        "duration": "20 godz. 49 min",
+        "series_info": "Tom 1 z 3; trzy audiobooki w katalogu Audioteki; dostęp abonamentowy kolejnych niepotwierdzony.",
+        "lc_rating": 7.6,
+        "lc_votes": 14,
+        "audio_rating": 4.9,
+        "audio_votes": 9,
+        "audio_rating_note": "Audioteka; publiczne dane z indeksowanych kart/list.",
+        "lc_url": "https://lubimyczytac.pl/ksiazka/5230125/interitus-kronika-ginacego-swiata",
+        "audio_cover_page": "https://audioteka.com/pl/audiobook/interitus-kronika-ginacego-swiata/",
+        "checked_at": "2026-11-30",
+        "source_note": "Publiczna karta wskazuje Klub; dostęp na koncie i bezpośredni adres obrazu niezweryfikowane. Prognoza orientacyjna, z uwzględnieniem dostępnych kryteriów."
+      }
+    },
+    {
+      "title": "Zbędni",
+      "author": "Wojciech Chmielarz",
+      "score": 8.8,
+      "feedback": "",
+      "series": "",
+      "platform": "Audioteka Klub",
+      "url": "https://audioteka.com/pl/audiobook/zbedni-chmielarz/",
+      "details": {
+        "genre": "Kryminał / thriller",
+        "description": "Mężczyzna ukrywa skutki wypadku, a potem próbuje odkryć tożsamość ofiary, której nikt nie szuka.",
+        "reason": "Wielowątkowa zagadka i moralne dylematy; kandydat HYBRID.",
+        "narrator": "Mariusz Bonaszewski",
+        "duration": "13 godz. 45 min",
+        "series_info": "Samodzielna powieść",
+        "lc_rating": 7.2,
+        "lc_votes": 4172,
+        "audio_rating": 4.7,
+        "audio_votes": 594,
+        "audio_rating_note": "Audioteka; publiczne dane z indeksowanych kart/list.",
+        "lc_url": "https://lubimyczytac.pl/ksiazka/5116696/zbedni",
+        "audio_cover_page": "https://audioteka.com/pl/audiobook/zbedni-chmielarz/",
+        "checked_at": "2026-11-30",
+        "source_note": "Publiczna karta wskazuje Klub; dostęp na koncie i bezpośredni adres obrazu niezweryfikowane. Prognoza orientacyjna, z uwzględnieniem dostępnych kryteriów."
+      }
+    },
+    {
+      "title": "Samozwaniec. Tom 1",
+      "author": "Jacek Komuda",
+      "score": 8.7,
+      "feedback": "",
+      "series": "Orły na Kremlu",
+      "platform": "Audioteka Klub",
+      "url": "https://audioteka.com/pl/audiobook/samozwaniec-t1/",
+      "details": {
+        "genre": "Historyczna / przygodowa",
+        "description": "Awanturnicza wyprawa polskiej szlachty na Moskwę na początku XVII wieku.",
+        "reason": "Rozbudowany świat historyczny, polityka i przygoda.",
+        "narrator": "Leszek Filipowicz",
+        "duration": "14 godz. 25 min",
+        "series_info": "Tom 1; cztery tomy Samozwańca i Moskiewska ladacznica (tom 5) w audio; dalszy cykl niepełny.",
+        "lc_rating": 7.2,
+        "lc_votes": 1830,
+        "audio_rating": 4.5,
+        "audio_votes": 148,
+        "audio_rating_note": "Audioteka; publiczne dane z indeksowanych kart/list.",
+        "lc_url": "https://lubimyczytac.pl/ksiazka/7015/samozwaniec-tom-1",
+        "audio_cover_page": "https://audioteka.com/pl/audiobook/samozwaniec-t1/",
+        "checked_at": "2026-11-30",
+        "source_note": "Publiczna karta wskazuje Klub; dostęp na koncie i bezpośredni adres obrazu niezweryfikowane. Prognoza orientacyjna, z uwzględnieniem dostępnych kryteriów."
+      }
+    },
+    {
+      "title": "Kanthy. Od wszelakich złych przygód...",
+      "author": "Przemysław Gąsiorek",
+      "score": 8.5,
+      "feedback": "",
+      "series": "Kanthy",
+      "platform": "Audioteka Klub",
+      "url": "https://audioteka.com/pl/audiobook/kanthy-od-wszelakich-zlych-przygod/",
+      "details": {
+        "genre": "Fantasy historyczne / folklor",
+        "description": "W XV-wiecznym Księstwie Oświęcimskim hazardzista Jaczemir wplątuje się w konflikt ze szlachcicem.",
+        "reason": "Lokalne realia Śląska i Beskidów, legendy i magia.",
+        "narrator": "Przemysław Bargiel",
+        "duration": "14 godz. 45 min",
+        "series_info": "Tom 1; drugi tom Beskidy w mrokach dziejów, wersji audio nie potwierdzono.",
+        "lc_rating": 7.7,
+        "lc_votes": 58,
+        "audio_rating": 4,
+        "audio_votes": 8,
+        "audio_rating_note": "Audioteka; publiczne dane z indeksowanych kart/list.",
+        "lc_url": "https://lubimyczytac.pl/ksiazka/4992650/kanthy-od-wszelakich-zlych-przygod",
+        "audio_cover_page": "https://audioteka.com/pl/audiobook/kanthy-od-wszelakich-zlych-przygod/",
+        "checked_at": "2026-11-30",
+        "source_note": "Publiczna karta wskazuje Klub; dostęp na koncie i bezpośredni adres obrazu niezweryfikowane. Prognoza orientacyjna, z uwzględnieniem dostępnych kryteriów."
+      }
+    },
+    {
+      "title": "Doppelgänger. Sobowtór",
+      "author": "Andrzej Gołda, Katarzyna Rygiel",
+      "score": 8.4,
+      "feedback": "",
+      "series": "",
+      "platform": "Audioteka Klub",
+      "url": "https://audioteka.com/pl/audiobook/doppelgnger-sobowtor/",
+      "details": {
+        "genre": "Thriller szpiegowski",
+        "description": "Agent wywiadu przyjmuje cudzą tożsamość i wkracza w życie obcej rodziny w Europie Zachodniej.",
+        "reason": "Wywiad PRL i podwójna tożsamość; kandydat HYBRID.",
+        "narrator": "Jakub Gierszał",
+        "duration": "10 godz. 23 min",
+        "series_info": "Samodzielna powieść",
+        "lc_rating": null,
+        "lc_votes": null,
+        "audio_rating": 4.1,
+        "audio_votes": 101,
+        "audio_rating_note": "Audioteka; publiczne dane z indeksowanych kart/list.",
+        "lc_url": null,
+        "audio_cover_page": "https://audioteka.com/pl/audiobook/doppelgnger-sobowtor/",
+        "checked_at": "2026-11-30",
+        "source_note": "Publiczna karta wskazuje Klub; dostęp na koncie i bezpośredni adres obrazu niezweryfikowane. Prognoza orientacyjna, z uwzględnieniem dostępnych kryteriów."
+      }
+    },
+    {
+      "title": "Taniec marionetek",
+      "author": "Tomasz Niziński",
+      "score": 8.3,
+      "feedback": "",
+      "series": "Wyblakłe sztandary",
+      "platform": "Audioteka Klub",
+      "url": "https://audioteka.com/pl/audiobook/taniec-marionetek/",
+      "details": {
+        "genre": "Fantasy / czarny humor",
+        "description": "W świecie magii i najemników interesy oraz intrygi okazują się ważniejsze niż heroiczne ideały.",
+        "reason": "Nieidealni bohaterowie i przewrotny humor; niższa ocena książkowa.",
+        "narrator": "Wojciech Masiak",
+        "duration": "9 godz. 24 min",
+        "series_info": "Tom 1 z 2; Porozumienie Trzech także w Klubie.",
+        "lc_rating": 6.7,
+        "lc_votes": 167,
+        "audio_rating": 4.6,
+        "audio_votes": 47,
+        "audio_rating_note": "Audioteka; publiczne dane z indeksowanych kart/list.",
+        "lc_url": "https://lubimyczytac.pl/ksiazka/4844345/taniec-marionetek",
+        "audio_cover_page": "https://audioteka.com/pl/audiobook/taniec-marionetek/",
+        "checked_at": "2026-11-30",
+        "source_note": "Publiczna karta wskazuje Klub; dostęp na koncie i bezpośredni adres obrazu niezweryfikowane. Prognoza orientacyjna, z uwzględnieniem dostępnych kryteriów."
+      }
+    },
+    {
+      "title": "Przełęcz złamanego serca",
+      "author": "Alistair MacLean",
+      "score": 8.2,
+      "feedback": "",
+      "series": "",
+      "platform": "Audioteka Klub",
+      "url": "https://audioteka.com/pl/audiobook/przelecz-zlamanego-serca/",
+      "details": {
+        "genre": "Western / sensacja / superprodukcja",
+        "description": "Pociąg z zaopatrzeniem zmierza do odległego fortu, a pasażerowie skrywają własne tajemnice.",
+        "reason": "Zagadka w zamkniętej przestrzeni i wielogłosowa realizacja; kandydat HYBRID.",
+        "narrator": "Adam Ferency, Michał Żurawski, Piotr Adamczyk i zespół",
+        "duration": "5 godz. 33 min",
+        "series_info": "Samodzielna powieść",
+        "lc_rating": 6.6,
+        "lc_votes": 767,
+        "audio_rating": 4.5,
+        "audio_votes": 322,
+        "audio_rating_note": "Audioteka; publiczne dane z indeksowanych kart/list.",
+        "lc_url": "https://lubimyczytac.pl/ksiazka/29392/przelecz-zlamanego-serca",
+        "audio_cover_page": "https://audioteka.com/pl/audiobook/przelecz-zlamanego-serca/",
+        "checked_at": "2026-11-30",
+        "source_note": "Publiczna karta wskazuje Klub; dostęp na koncie i bezpośredni adres obrazu niezweryfikowane. Prognoza orientacyjna, z uwzględnieniem dostępnych kryteriów."
+      }
+    },
+    {
+      "title": "Wehikuł czasu",
+      "author": "Herbert George Wells",
+      "score": 8.2,
+      "feedback": "",
+      "series": "",
+      "platform": "Audioteka Klub",
+      "url": "https://audioteka.com/pl/audiobook/wehikul-czasu-ksiazka-autora-wojny-swiatow/",
+      "details": {
+        "genre": "Science fiction / podróże w czasie",
+        "description": "Wynalazca przenosi się w odległą przyszłość, gdzie poznaje dwa odmienne społeczeństwa.",
+        "reason": "Klasyka SF i refleksja nad rozwojem cywilizacji; krótka forma.",
+        "narrator": "Aleksander Bromberek",
+        "duration": "3 godz. 54 min",
+        "series_info": "Samodzielna powieść",
+        "lc_rating": 7.2,
+        "lc_votes": 87,
+        "audio_rating": 4.4,
+        "audio_votes": 10,
+        "audio_rating_note": "Audioteka; publiczne dane z indeksowanych kart/list.",
+        "lc_url": "https://lubimyczytac.pl/ksiazka/145596/wehikul-czasu",
+        "audio_cover_page": "https://audioteka.com/pl/audiobook/wehikul-czasu-ksiazka-autora-wojny-swiatow/",
+        "checked_at": "2026-11-30",
+        "source_note": "Publiczna karta wskazuje Klub; dostęp na koncie i bezpośredni adres obrazu niezweryfikowane. Prognoza orientacyjna, z uwzględnieniem dostępnych kryteriów."
+      }
+    }
+  ],
+  "purchase_checks": [
+    {
+      "title": "Atlas chmur",
+      "author": "David Mitchell",
+      "checked_at": "2026-11-30",
+      "audioteka": {
+        "status": "paid",
+        "url": "https://audioteka.com/pl/audiobook/atlas-chmur/",
+        "price_pln": 22.9,
+        "access_verified": false,
+        "price_verified": false,
+        "note": "Obserwacja HYBRID 2026-11-30T18:00:07+00:00: cena klubowa 22.9 PLN, poza Klubem 34.9 PLN. Nie jest potwierdzeniem na zalogowanym koncie."
+      },
+      "storytel": {
+        "status": "not_found",
+        "url": "",
+        "access_verified": false,
+        "note": "Nie odnaleziono dokładnego polskiego audiobooka w publicznie indeksowanych wynikach wyszukiwania; brak potwierdzenia nie oznacza pewności braku."
+      }
+    },
+    {
+      "title": "Dzień Szakala",
+      "author": "Frederick Forsyth",
+      "checked_at": "2026-11-30",
+      "audioteka": {
+        "status": "paid",
+        "url": "https://audioteka.com/pl/audiobook/dzien-szakala/",
+        "price_pln": 22.9,
+        "access_verified": false,
+        "price_verified": false,
+        "note": "Obserwacja HYBRID 2026-11-30T18:00:07+00:00: cena klubowa 22.9 PLN, poza Klubem 45.99 PLN. Nie jest potwierdzeniem na zalogowanym koncie."
+      },
+      "storytel": {
+        "status": "not_found",
+        "url": "",
+        "access_verified": false,
+        "note": "Nie odnaleziono dokładnego polskiego audiobooka w publicznie indeksowanych wynikach wyszukiwania; brak potwierdzenia nie oznacza pewności braku."
+      }
+    },
+    {
+      "title": "Kredziarz",
+      "author": "C.J. Tudor",
+      "checked_at": "2026-11-30",
+      "audioteka": {
+        "status": "paid",
+        "url": "https://audioteka.com/pl/audiobook/kredziarz/",
+        "price_pln": 22.9,
+        "access_verified": false,
+        "price_verified": false,
+        "note": "Obserwacja HYBRID 2026-11-30T18:00:09+00:00: cena klubowa 22.9 PLN, poza Klubem 39.99 PLN. Nie jest potwierdzeniem na zalogowanym koncie."
+      },
+      "storytel": {
+        "status": "not_found",
+        "url": "",
+        "access_verified": false,
+        "note": "Nie odnaleziono dokładnego polskiego audiobooka w publicznie indeksowanych wynikach wyszukiwania; brak potwierdzenia nie oznacza pewności braku."
+      }
+    },
+    {
+      "title": "Lot nad kukułczym gniazdem",
+      "author": "Ken Kesey",
+      "checked_at": "2026-11-30",
+      "audioteka": {
+        "status": "paid",
+        "url": "https://audioteka.com/pl/audiobook/lot-nad-kukulczym-gniazdem/",
+        "price_pln": 22.9,
+        "access_verified": false,
+        "price_verified": false,
+        "note": "Obserwacja HYBRID 2026-11-30T18:00:11+00:00: cena klubowa 22.9 PLN, poza Klubem 47.99 PLN. Nie jest potwierdzeniem na zalogowanym koncie."
+      },
+      "storytel": {
+        "status": "not_found",
+        "url": "",
+        "access_verified": false,
+        "note": "Nie odnaleziono dokładnego polskiego audiobooka w publicznie indeksowanych wynikach wyszukiwania; brak potwierdzenia nie oznacza pewności braku."
+      }
+    },
+    {
+      "title": "Ostatni brzeg",
+      "author": "Nevil Shute",
+      "checked_at": "2026-11-30",
+      "audioteka": {
+        "status": "paid",
+        "url": "https://audioteka.com/pl/audiobook/ostatni-brzeg/",
+        "price_pln": 22.9,
+        "access_verified": false,
+        "price_verified": false,
+        "note": "Obserwacja HYBRID 2026-11-30T18:00:13+00:00: cena klubowa 22.9 PLN, poza Klubem 49.99 PLN. Nie jest potwierdzeniem na zalogowanym koncie."
+      },
+      "storytel": {
+        "status": "not_found",
+        "url": "",
+        "access_verified": false,
+        "note": "Nie odnaleziono dokładnego polskiego audiobooka w publicznie indeksowanych wynikach wyszukiwania; brak potwierdzenia nie oznacza pewności braku."
+      }
+    },
+    {
+      "title": "Siedem Mieczy. Księga I",
+      "author": "Anthony Ryan",
+      "checked_at": "2026-11-30",
+      "audioteka": {
+        "status": "paid",
+        "url": "https://audioteka.com/pl/audiobook/siedem-mieczy-opowiesci-z-serii-siedmiu-mieczy-ksiega-1/",
+        "price_pln": 22.9,
+        "access_verified": false,
+        "price_verified": false,
+        "note": "Obserwacja HYBRID 2026-11-30T18:00:15+00:00: cena klubowa 22.9 PLN, poza Klubem 55.99 PLN. Nie jest potwierdzeniem na zalogowanym koncie."
+      },
+      "storytel": {
+        "status": "not_found",
+        "url": "",
+        "access_verified": false,
+        "note": "Nie odnaleziono dokładnego polskiego audiobooka w publicznie indeksowanych wynikach wyszukiwania; brak potwierdzenia nie oznacza pewności braku."
+      }
+    },
+    {
+      "title": "Wypadek",
+      "author": "Freida McFadden",
+      "checked_at": "2026-11-30",
+      "audioteka": {
+        "status": "paid",
+        "url": "https://audioteka.com/pl/audiobook/wypadek-czwarta-strona/",
+        "price_pln": 22.9,
+        "access_verified": false,
+        "price_verified": false,
+        "note": "Obserwacja HYBRID 2026-11-30T18:00:17+00:00: cena klubowa 22.9 PLN, poza Klubem 49.99 PLN. Nie jest potwierdzeniem na zalogowanym koncie."
+      },
+      "storytel": {
+        "status": "not_found",
+        "url": "",
+        "access_verified": false,
+        "note": "Nie odnaleziono dokładnego polskiego audiobooka w publicznie indeksowanych wynikach wyszukiwania; brak potwierdzenia nie oznacza pewności braku."
+      }
+    }
+  ]
+}
