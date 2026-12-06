@@ -1,0 +1,141 @@
+{
+  "schema": "joos71-report-v1",
+  "report_id": "raport-0006",
+  "date": "2026-12-06",
+  "recommendations": [],
+  "purchase_checks": [
+    {
+      "title": "Lot nad kukułczym gniazdem",
+      "author": "Ken Kesey",
+      "checked_at": "2026-12-06",
+      "audioteka": {
+        "status": "paid",
+        "url": "https://audioteka.com/pl/audiobook/lot-nad-kukulczym-gniazdem/",
+        "price_pln": 22.9,
+        "note": "Cena klubowa z kopii strony sprzed dwóch miesięcy, niepotwierdzona aktualnie.",
+        "access_verified": false,
+        "price_verified": false
+      },
+      "storytel": {
+        "status": "unknown",
+        "url": null,
+        "note": "Wyszukiwanie nie potwierdziło właściwej karty ani dostępu.",
+        "access_verified": false
+      }
+    },
+    {
+      "title": "Dzień Szakala",
+      "author": "Frederick Forsyth",
+      "checked_at": "2026-12-06",
+      "audioteka": {
+        "status": "paid",
+        "url": "https://audioteka.com/pl/audiobook/dzien-szakala/",
+        "price_pln": 22.9,
+        "note": "Cena klubowa z kopii strony sprzed dwóch miesięcy, niepotwierdzona aktualnie.",
+        "access_verified": false,
+        "price_verified": false
+      },
+      "storytel": {
+        "status": "unknown",
+        "url": null,
+        "note": "Wyszukiwanie nie potwierdziło właściwej karty ani dostępu.",
+        "access_verified": false
+      }
+    },
+    {
+      "title": "Kredziarz",
+      "author": "C.J. Tudor",
+      "checked_at": "2026-12-06",
+      "audioteka": {
+        "status": "paid",
+        "url": "https://audioteka.com/pl/audiobook/kredziarz/",
+        "price_pln": 22.9,
+        "note": "Cena klubowa z kopii strony sprzed dwóch miesięcy, niepotwierdzona aktualnie.",
+        "access_verified": false,
+        "price_verified": false
+      },
+      "storytel": {
+        "status": "unknown",
+        "url": null,
+        "note": "Wyszukiwanie nie potwierdziło właściwej karty ani dostępu.",
+        "access_verified": false
+      }
+    },
+    {
+      "title": "Atlas chmur",
+      "author": "David Mitchell",
+      "checked_at": "2026-12-06",
+      "audioteka": {
+        "status": "paid",
+        "url": "https://audioteka.com/pl/audiobook/atlas-chmur/",
+        "price_pln": 22.9,
+        "note": "Cena klubowa z kopii strony sprzed dwóch miesięcy, niepotwierdzona aktualnie.",
+        "access_verified": false,
+        "price_verified": false
+      },
+      "storytel": {
+        "status": "unknown",
+        "url": null,
+        "note": "Wyszukiwanie nie potwierdziło właściwej karty ani dostępu.",
+        "access_verified": false
+      }
+    },
+    {
+      "title": "Ostatni brzeg",
+      "author": "Nevil Shute",
+      "checked_at": "2026-12-06",
+      "audioteka": {
+        "status": "paid",
+        "url": "https://audioteka.com/pl/audiobook/ostatni-brzeg/",
+        "price_pln": 22.9,
+        "note": "Cena klubowa z kopii strony sprzed dwóch miesięcy, niepotwierdzona aktualnie.",
+        "access_verified": false,
+        "price_verified": false
+      },
+      "storytel": {
+        "status": "unknown",
+        "url": null,
+        "note": "Wyszukiwanie nie potwierdziło właściwej karty ani dostępu.",
+        "access_verified": false
+      }
+    },
+    {
+      "title": "Wypadek",
+      "author": "Freida McFadden",
+      "checked_at": "2026-12-06",
+      "audioteka": {
+        "status": "paid",
+        "url": "https://audioteka.com/pl/audiobook/wypadek-czwarta-strona/",
+        "price_pln": 22.9,
+        "note": "Cena klubowa z kopii strony sprzed miesiąca, niepotwierdzona aktualnie.",
+        "access_verified": false,
+        "price_verified": false
+      },
+      "storytel": {
+        "status": "unknown",
+        "url": null,
+        "note": "Wyszukiwanie nie potwierdziło właściwej karty ani dostępu.",
+        "access_verified": false
+      }
+    },
+    {
+      "title": "Siedem Mieczy. Księga I",
+      "author": "Anthony Ryan",
+      "checked_at": "2026-12-06",
+      "audioteka": {
+        "status": "paid",
+        "url": "https://audioteka.com/pl/audiobook/siedem-mieczy-opowiesci-z-serii-siedmiu-mieczy-ksiega-1/",
+        "price_pln": 22.9,
+        "note": "Cena klubowa z kopii strony sprzed miesiąca, niepotwierdzona aktualnie.",
+        "access_verified": false,
+        "price_verified": false
+      },
+      "storytel": {
+        "status": "unknown",
+        "url": null,
+        "note": "Wyszukiwanie nie potwierdziło właściwej karty ani dostępu.",
+        "access_verified": false
+      }
+    }
+  ]
+}
