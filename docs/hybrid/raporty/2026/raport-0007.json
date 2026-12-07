@@ -1,0 +1,439 @@
+{
+  "schema": "joos71-report-v1",
+  "report_id": "raport-0007",
+  "date": "2026-12-07",
+  "recommendations": [
+    {
+      "title": "Złamany mistrz. Tryb hardkor. Tom 1",
+      "author": "Michał Zientek",
+      "score": 9,
+      "feedback": "",
+      "series": "Tryb hardkor",
+      "platform": "Audioteka",
+      "url": "https://audioteka.com/pl/audiobook/zlamany-mistrz-tryb-hardkor-tom-1/",
+      "details": {
+        "genre": "LitRPG, science fiction",
+        "description": "Mistrz sztuk walki po wypadku wchodzi do gry, w której stawką staje się jego realne życie.",
+        "reason": "Blisko Drogi szamana; mechaniki gry, rozwój bohatera. Szacunek 80% wag; pominięto brak niezależnej oceny lektora, recenzji i reakcji oraz kompletności serii.",
+        "narrator": "Wojciech Masiak",
+        "duration": "7 godz. 20 min",
+        "series_info": "Tom 1; dalsza kompletność niepotwierdzona",
+        "lc_rating": 7.5,
+        "lc_votes": 81,
+        "audio_rating": 5,
+        "audio_votes": 185,
+        "cover_url": "https://s.lubimyczytac.pl/upload/books/5244000/5244082/1367979-170x243.jpg",
+        "lc_url": "https://lubimyczytac.pl/ksiazka/5244082/tryb-hardkor-zlamany-mistrz",
+        "checked_at": "2026-12-07",
+        "source_note": "Pełny polski audiobook; publiczna karta wskazuje Dostępne w Klubie; bez logowania.",
+        "lc_cover_url": "https://s.lubimyczytac.pl/upload/books/5244000/5244082/1367979-170x243.jpg",
+        "audio_cover_page": "https://audioteka.com/pl/audiobook/zlamany-mistrz-tryb-hardkor-tom-1/"
+      }
+    },
+    {
+      "title": "Później",
+      "author": "Stephen King",
+      "score": 8.9,
+      "feedback": "",
+      "series": "",
+      "platform": "Audioteka",
+      "url": "https://audioteka.com/pl/audiobook/pozniej/",
+      "details": {
+        "genre": "Horror, kryminał nadprzyrodzony",
+        "description": "Chłopiec widzący zmarłych zostaje uwikłany w śledztwo, które wystawia jego dar na próbę.",
+        "reason": "To i Dallas '63 ocenione na 10/10; wątek nadnaturalny i śledztwo. Szacunek 84% wag; pominięto brak niezależnej oceny lektora, recenzji i reakcji.",
+        "narrator": "Maciej Kowalik",
+        "duration": "6 godz. 29 min",
+        "series_info": "Powieść samodzielna",
+        "lc_rating": 7,
+        "lc_votes": 317,
+        "audio_rating": 4.4,
+        "audio_votes": 118,
+        "cover_url": "https://covers.storytel.com/jpg-640/9788384390153.45445aba-62bd-470f-b4a5-3b44d11ed406?optimize=high",
+        "lc_url": "https://lubimyczytac.pl/ksiazka/5100421/pozniej",
+        "checked_at": "2026-12-07",
+        "source_note": "Pełny polski audiobook; publiczna karta wskazuje Dostępne w Klubie; bez logowania.",
+        "story_cover_url": "https://covers.storytel.com/jpg-640/9788384390153.45445aba-62bd-470f-b4a5-3b44d11ed406?optimize=high",
+        "audio_cover_page": "https://audioteka.com/pl/audiobook/pozniej/"
+      }
+    },
+    {
+      "title": "Rubikon",
+      "author": "Tomasz Kieres",
+      "score": 8.8,
+      "feedback": "",
+      "series": "",
+      "platform": "Audioteka",
+      "url": "https://audioteka.com/pl/audiobook/rubikon/",
+      "details": {
+        "genre": "Thriller, kryminał",
+        "description": "Osoby dotknięte stratą decydują się działać poza prawem; konsekwencje odwetu wymykają się spod kontroli.",
+        "reason": "Mroczny thriller o granicach sprawiedliwości; karta audio bez ocen. Szacunek 84% wag; pominięto brak niezależnej oceny lektora, recenzji i reakcji.",
+        "narrator": "Mateusz Drozda",
+        "duration": "16 godz. 24 min",
+        "series_info": "Powieść samodzielna",
+        "lc_rating": 7.9,
+        "lc_votes": 127,
+        "audio_rating": null,
+        "audio_votes": null,
+        "cover_url": "https://s.lubimyczytac.pl/upload/books/5256000/5256285/1390953-352x500.jpg",
+        "lc_url": "https://lubimyczytac.pl/ksiazka/5256285/rubikon",
+        "checked_at": "2026-12-07",
+        "source_note": "Pełny polski audiobook; publiczna karta wskazuje Dostępne w Klubie; bez logowania.",
+        "lc_cover_url": "https://s.lubimyczytac.pl/upload/books/5256000/5256285/1390953-352x500.jpg",
+        "audio_cover_page": "https://audioteka.com/pl/audiobook/rubikon/"
+      }
+    },
+    {
+      "title": "Prosta sprawa",
+      "author": "Wojciech Chmielarz",
+      "score": 8.7,
+      "feedback": "",
+      "series": "Bezimienny",
+      "platform": "Audioteka",
+      "url": "https://audioteka.com/pl/audiobook/prosta-sprawa-marginesy/",
+      "details": {
+        "genre": "Sensacja, kryminał",
+        "description": "Poszukiwanie dawnego przyjaciela w Karkonoszach prowadzi do konfliktu z przestępcami.",
+        "reason": "Podpalacz (9/10), Farma lalek (8/10); nowy cykl tego autora. Szacunek 80% wag; pominięto brak niezależnej oceny lektora, recenzji i reakcji oraz kompletności serii.",
+        "narrator": "Przemysław Bluszcz",
+        "duration": "10 godz. 24 min",
+        "series_info": "Tom 1; pięć znanych tomów; dostępność wszystkich nagrań niepotwierdzona",
+        "lc_rating": 7,
+        "lc_votes": 6107,
+        "audio_rating": 4.6,
+        "audio_votes": 436,
+        "cover_url": "https://s.lubimyczytac.pl/upload/books/4933000/4933594/843935-352x500.jpg",
+        "lc_url": "https://lubimyczytac.pl/ksiazka/4933594/prosta-sprawa",
+        "checked_at": "2026-12-07",
+        "source_note": "Pełny polski audiobook; publiczna karta wskazuje Dostępne w Klubie; bez logowania.",
+        "lc_cover_url": "https://s.lubimyczytac.pl/upload/books/4933000/4933594/843935-352x500.jpg",
+        "audio_cover_page": "https://audioteka.com/pl/audiobook/prosta-sprawa-marginesy/"
+      }
+    },
+    {
+      "title": "Podpalaczka",
+      "author": "Stephen King",
+      "score": 8.7,
+      "feedback": "",
+      "series": "",
+      "platform": "Audioteka",
+      "url": "https://audioteka.com/pl/audiobook/podpalaczka/",
+      "details": {
+        "genre": "Horror, science fiction",
+        "description": "Ojciec i córka obdarzeni niezwykłymi zdolnościami próbują uciec przed tajną agencją.",
+        "reason": "Podobieństwo do To i Instytutu; dłuższa powieść. Szacunek 84% wag; pominięto brak niezależnej oceny lektora, recenzji i reakcji.",
+        "narrator": "Leszek Filipowicz",
+        "duration": "17 godz. 49 min",
+        "series_info": "Powieść samodzielna",
+        "lc_rating": 6.9,
+        "lc_votes": 7608,
+        "audio_rating": 4.2,
+        "audio_votes": 37,
+        "cover_url": "https://s.lubimyczytac.pl/upload/books/5175000/5175399/1244336-170x243.jpg",
+        "lc_url": "https://lubimyczytac.pl/ksiazka/5175399/podpalaczka",
+        "checked_at": "2026-12-07",
+        "source_note": "Pełny polski audiobook; publiczna karta wskazuje Dostępne w Klubie; bez logowania.",
+        "lc_cover_url": "https://s.lubimyczytac.pl/upload/books/5175000/5175399/1244336-170x243.jpg",
+        "audio_cover_page": "https://audioteka.com/pl/audiobook/podpalaczka/"
+      }
+    },
+    {
+      "title": "Jego piękna żona",
+      "author": "Loreth Anne White",
+      "score": 8.6,
+      "feedback": "",
+      "series": "",
+      "platform": "Storytel",
+      "url": "https://www.storytel.com/pl/books/jego-pi%C4%99kna-%C5%BCona-15217316",
+      "details": {
+        "genre": "Thriller psychologiczny",
+        "description": "Obserwatorka życia sąsiadów staje się świadkiem zbrodni i odkrywa ich skrywane sekrety.",
+        "reason": "Zagadki i manipulacja; Storytel zamiast płatnej Audioteki. Szacunek 84% wag; pominięto brak niezależnej oceny lektora, recenzji i reakcji.",
+        "narrator": "Zofia Zoń",
+        "duration": "10 godz. 54 min",
+        "series_info": "Powieść samodzielna",
+        "lc_rating": 7.3,
+        "lc_votes": 767,
+        "audio_rating": 4.7,
+        "audio_votes": 122,
+        "cover_url": "https://s.lubimyczytac.pl/upload/books/5252000/5252499/1381918-352x500.jpg",
+        "lc_url": "https://lubimyczytac.pl/ksiazka/5252499/jego-piekna-zona",
+        "checked_at": "2026-12-07",
+        "source_note": "Publiczna polska karta Storytel i produktowe potwierdzenie abonamentu w RC6 z 07.12; pełne wydanie potwierdzone także zgodnością długości z kartą Audioteki.",
+        "lc_cover_url": "https://s.lubimyczytac.pl/upload/books/5252000/5252499/1381918-352x500.jpg",
+        "story_cover_page": "https://www.storytel.com/pl/books/jego-pi%C4%99kna-%C5%BCona-15217316"
+      }
+    },
+    {
+      "title": "Wszystko zostaje w rodzinie",
+      "author": "John Marrs",
+      "score": 8.5,
+      "feedback": "",
+      "series": "",
+      "platform": "Audioteka",
+      "url": "https://audioteka.com/pl/audiobook/wszystko-zostaje-w-rodzinie-czwarta-strona/",
+      "details": {
+        "genre": "Thriller psychologiczny",
+        "description": "Remont starego domu prowadzi małżeństwo do odkrycia tajemnic jego dawnych mieszkańców.",
+        "reason": "Sekrety rodzinne i zwroty akcji podobne do wysoko ocenionej Pomocy domowej. Szacunek 84% wag; pominięto brak niezależnej oceny lektora, recenzji i reakcji.",
+        "narrator": "Krzysztof Polkowski",
+        "duration": "10 godz. 46 min",
+        "series_info": "Powieść samodzielna",
+        "lc_rating": 7.4,
+        "lc_votes": 1182,
+        "audio_rating": 4.3,
+        "audio_votes": 65,
+        "cover_url": "https://s.lubimyczytac.pl/upload/books/5182000/5182589/1285021-170x243.jpg",
+        "lc_url": "https://lubimyczytac.pl/ksiazka/5182589/wszystko-zostaje-w-rodzinie",
+        "checked_at": "2026-12-07",
+        "source_note": "Pełny polski audiobook; publiczna karta wskazuje Dostępne w Klubie; bez logowania.",
+        "lc_cover_url": "https://s.lubimyczytac.pl/upload/books/5182000/5182589/1285021-170x243.jpg",
+        "audio_cover_page": "https://audioteka.com/pl/audiobook/wszystko-zostaje-w-rodzinie-czwarta-strona/"
+      }
+    },
+    {
+      "title": "Nie oświadczam się",
+      "author": "Wiesław Łuka",
+      "score": 8.5,
+      "feedback": "",
+      "series": "",
+      "platform": "Audioteka",
+      "url": "https://audioteka.com/pl/audiobook/nie-oswiadczam-sie/",
+      "details": {
+        "genre": "True crime, reportaż",
+        "description": "Reportaż o zbrodni połanieckiej, procesie i społecznej zmowie milczenia.",
+        "reason": "Dokumentalne śledztwo i mechanizmy milczenia społeczności. Szacunek 84% wag; pominięto brak niezależnej oceny lektora, recenzji i reakcji.",
+        "narrator": "Grzegorz Przybył",
+        "duration": "7 godz. 33 min",
+        "series_info": "Samodzielny reportaż; seria wydawnicza nie jest cyklem fabularnym",
+        "lc_rating": 7.2,
+        "lc_votes": 1619,
+        "audio_rating": 4.6,
+        "audio_votes": 51,
+        "cover_url": "https://s.lubimyczytac.pl/upload/books/5175000/5175461/1418512-352x500.jpg",
+        "lc_url": "https://lubimyczytac.pl/ksiazka/5175461/nie-oswiadczam-sie",
+        "checked_at": "2026-12-07",
+        "source_note": "Pełny polski audiobook; publiczna karta wskazuje Dostępne w Klubie; bez logowania.",
+        "lc_cover_url": "https://s.lubimyczytac.pl/upload/books/5175000/5175461/1418512-352x500.jpg",
+        "audio_cover_page": "https://audioteka.com/pl/audiobook/nie-oswiadczam-sie/"
+      }
+    },
+    {
+      "title": "Kocham cię, zrób mi przelew. Historie o miłości, która kosztowała miliony, zdrowie, a nawet życie",
+      "author": "Klaudia Ziółkowska",
+      "score": 8.4,
+      "feedback": "",
+      "series": "",
+      "platform": "Storytel",
+      "url": "https://www.storytel.com/pl/books/kocham-ci%C4%99-zr%C3%B3b-mi-przelew-historie-o-mi%C5%82o%C5%9Bci-kt%C3%B3ra-kosztowa%C5%82a-miliony-zdrowie-a-nawet-%C5%BCycie-15113305",
+      "details": {
+        "genre": "True crime, reportaż",
+        "description": "Historie ofiar oszustw uczuciowych i mechanizmów budowania zaufania przez sprawców.",
+        "reason": "Prawdziwe sprawy i psychologia oszustw; Storytel zamiast zakupu. Szacunek 84% wag; pominięto brak niezależnej oceny lektora, recenzji i reakcji.",
+        "narrator": "Anna-Maria Sieklucka",
+        "duration": "7 godz. 14 min",
+        "series_info": "Samodzielny reportaż",
+        "lc_rating": 7.9,
+        "lc_votes": 154,
+        "audio_rating": 4.7,
+        "audio_votes": 31,
+        "cover_url": "https://s.lubimyczytac.pl/upload/books/5244000/5244687/1369054-352x500.jpg",
+        "lc_url": "https://lubimyczytac.pl/ksiazka/5244687/kocham-cie-zrob-mi-przelew",
+        "checked_at": "2026-12-07",
+        "source_note": "Publiczna polska karta Storytel i produktowe potwierdzenie abonamentu w RC6 z 07.12; pełne wydanie potwierdzone także zgodnością długości z kartą Audioteki.",
+        "lc_cover_url": "https://s.lubimyczytac.pl/upload/books/5244000/5244687/1369054-352x500.jpg",
+        "story_cover_page": "https://www.storytel.com/pl/books/kocham-ci%C4%99-zr%C3%B3b-mi-przelew-historie-o-mi%C5%82o%C5%9Bci-kt%C3%B3ra-kosztowa%C5%82a-miliony-zdrowie-a-nawet-%C5%BCycie-15113305"
+      }
+    },
+    {
+      "title": "To mogła być ona",
+      "author": "Lisa Jewell",
+      "score": 8.4,
+      "feedback": "",
+      "series": "",
+      "platform": "Audioteka",
+      "url": "https://audioteka.com/pl/audiobook/to-mogla-byc-ona/",
+      "details": {
+        "genre": "Thriller psychologiczny",
+        "description": "Zaginięcie nastolatki i znaleziony pies zmuszają kobietę do powrotu do miejsca związanego z jej przeszłością.",
+        "reason": "Zaginięcie i tajemnica przeszłości; ocena audio oparta na jednym głosie. Szacunek 84% wag; pominięto brak niezależnej oceny lektora, recenzji i reakcji.",
+        "narrator": "Marcin Władyniak",
+        "duration": "11 godz. 4 min",
+        "series_info": "Powieść samodzielna",
+        "lc_rating": 7.1,
+        "lc_votes": 40,
+        "audio_rating": 5,
+        "audio_votes": 1,
+        "cover_url": "https://s.lubimyczytac.pl/upload/books/5257000/5257755/1390215-170x243.jpg",
+        "lc_url": "https://lubimyczytac.pl/ksiazka/5257755/to-mogla-byc-ona",
+        "checked_at": "2026-12-07",
+        "source_note": "Pełny polski audiobook; publiczna karta wskazuje Dostępne w Klubie; bez logowania.",
+        "lc_cover_url": "https://s.lubimyczytac.pl/upload/books/5257000/5257755/1390215-170x243.jpg",
+        "audio_cover_page": "https://audioteka.com/pl/audiobook/to-mogla-byc-ona/"
+      }
+    },
+    {
+      "title": "Kochane córeczki",
+      "author": "Sally Hepworth",
+      "score": 8.4,
+      "feedback": "",
+      "series": "",
+      "platform": "Audioteka",
+      "url": "https://audioteka.com/pl/audiobook/kochane-coreczki/",
+      "details": {
+        "genre": "Thriller psychologiczny",
+        "description": "Odkrycie szczątków w dawnej posiadłości wychowawczej zmusza trzy dorosłe kobiety do konfrontacji z przeszłością.",
+        "reason": "Tajemnica, trauma i śledztwo; ostrożnie z oceną wykonania audio. Szacunek 84% wag; pominięto brak niezależnej oceny lektora, recenzji i reakcji.",
+        "narrator": "Dariusz Bilski",
+        "duration": "10 godz. 33 min",
+        "series_info": "Powieść samodzielna",
+        "lc_rating": 7.3,
+        "lc_votes": 810,
+        "audio_rating": 3.9,
+        "audio_votes": 14,
+        "cover_url": "https://s.lubimyczytac.pl/upload/books/5167000/5167201/1273547-170x243.jpg",
+        "lc_url": "https://lubimyczytac.pl/ksiazka/5167201/kochane-coreczki",
+        "checked_at": "2026-12-07",
+        "source_note": "Pełny polski audiobook; publiczna karta wskazuje Dostępne w Klubie; bez logowania.",
+        "lc_cover_url": "https://s.lubimyczytac.pl/upload/books/5167000/5167201/1273547-170x243.jpg",
+        "audio_cover_page": "https://audioteka.com/pl/audiobook/kochane-coreczki/"
+      }
+    }
+  ],
+  "purchase_checks": [
+    {
+      "title": "Lot nad kukułczym gniazdem",
+      "author": "Ken Kesey",
+      "checked_at": "2026-12-07",
+      "audioteka": {
+        "status": "paid",
+        "url": "https://audioteka.com/pl/audiobook/lot-nad-kukulczym-gniazdem/",
+        "price_pln": 22.9,
+        "note": "Cena klubowa 22,90 zł potwierdzona w RC6 07.12 i zgodna z publiczną kartą; nie na koncie.",
+        "access_verified": true,
+        "price_verified": true
+      },
+      "storytel": {
+        "status": "unknown",
+        "url": null,
+        "note": "Wyszukiwanie nie potwierdziło właściwej polskiej oferty; nie dowodzi braku.",
+        "access_verified": false
+      }
+    },
+    {
+      "title": "Dzień Szakala",
+      "author": "Frederick Forsyth",
+      "checked_at": "2026-12-07",
+      "audioteka": {
+        "status": "paid",
+        "url": "https://audioteka.com/pl/audiobook/dzien-szakala/",
+        "price_pln": 22.9,
+        "note": "22,90 zł za zakup w Klubie widoczne w publicznej karcie oraz obserwacji HYBRID 07.12; ostrożnie: bez pełnego potwierdzenia świeżości karty.",
+        "access_verified": false,
+        "price_verified": false
+      },
+      "storytel": {
+        "status": "unknown",
+        "url": null,
+        "note": "Wyszukiwanie nie potwierdziło właściwej polskiej oferty; nie dowodzi braku.",
+        "access_verified": false
+      }
+    },
+    {
+      "title": "Kredziarz",
+      "author": "C.J. Tudor",
+      "checked_at": "2026-12-07",
+      "audioteka": {
+        "status": "paid",
+        "url": "https://audioteka.com/pl/audiobook/kredziarz/",
+        "price_pln": 22.9,
+        "note": "22,90 zł za zakup w Klubie widoczne w publicznej karcie oraz obserwacji HYBRID 07.12; ostrożnie: bez pełnego potwierdzenia świeżości karty.",
+        "access_verified": false,
+        "price_verified": false
+      },
+      "storytel": {
+        "status": "unknown",
+        "url": null,
+        "note": "Wyszukiwanie nie potwierdziło właściwej polskiej oferty; nie dowodzi braku.",
+        "access_verified": false
+      }
+    },
+    {
+      "title": "Atlas chmur",
+      "author": "David Mitchell",
+      "checked_at": "2026-12-07",
+      "audioteka": {
+        "status": "paid",
+        "url": "https://audioteka.com/pl/audiobook/atlas-chmur/",
+        "price_pln": 22.9,
+        "note": "22,90 zł za zakup w Klubie widoczne w publicznej karcie oraz obserwacji HYBRID 07.12; ostrożnie: bez pełnego potwierdzenia świeżości karty.",
+        "access_verified": false,
+        "price_verified": false
+      },
+      "storytel": {
+        "status": "unknown",
+        "url": null,
+        "note": "Wyszukiwanie nie potwierdziło właściwej polskiej oferty; nie dowodzi braku.",
+        "access_verified": false
+      }
+    },
+    {
+      "title": "Ostatni brzeg",
+      "author": "Nevil Shute",
+      "checked_at": "2026-12-07",
+      "audioteka": {
+        "status": "paid",
+        "url": "https://audioteka.com/pl/audiobook/ostatni-brzeg/",
+        "price_pln": 22.9,
+        "note": "22,90 zł za zakup w Klubie widoczne w publicznej karcie oraz obserwacji HYBRID 07.12; ostrożnie: bez pełnego potwierdzenia świeżości karty.",
+        "access_verified": false,
+        "price_verified": false
+      },
+      "storytel": {
+        "status": "unknown",
+        "url": null,
+        "note": "Wyszukiwanie nie potwierdziło właściwej polskiej oferty; nie dowodzi braku.",
+        "access_verified": false
+      }
+    },
+    {
+      "title": "Wypadek",
+      "author": "Freida McFadden",
+      "checked_at": "2026-12-07",
+      "audioteka": {
+        "status": "paid",
+        "url": "https://audioteka.com/pl/audiobook/wypadek-czwarta-strona/",
+        "price_pln": 22.9,
+        "note": "Cena klubowa 22,90 zł potwierdzona w RC6 07.12 i zgodna z publiczną kartą; nie na koncie.",
+        "access_verified": true,
+        "price_verified": true
+      },
+      "storytel": {
+        "status": "unknown",
+        "url": null,
+        "note": "Wyszukiwanie nie potwierdziło właściwej polskiej oferty; nie dowodzi braku.",
+        "access_verified": false
+      }
+    },
+    {
+      "title": "Siedem Mieczy. Księga I",
+      "author": "Anthony Ryan",
+      "checked_at": "2026-12-07",
+      "audioteka": {
+        "status": "paid",
+        "url": "https://audioteka.com/pl/audiobook/siedem-mieczy-opowiesci-z-serii-siedmiu-mieczy-ksiega-1/",
+        "price_pln": 22.9,
+        "note": "22,90 zł za zakup w Klubie widoczne w publicznej karcie oraz obserwacji HYBRID 07.12; ostrożnie: bez pełnego potwierdzenia świeżości karty.",
+        "access_verified": false,
+        "price_verified": false
+      },
+      "storytel": {
+        "status": "unknown",
+        "url": null,
+        "note": "Wyszukiwanie nie potwierdziło właściwej polskiej oferty; nie dowodzi braku.",
+        "access_verified": false
+      }
+    }
+  ]
+}
