@@ -1,0 +1,852 @@
+{
+  "schema": "joos71-availability-evidence-v1",
+  "test_only": true,
+  "publication": false,
+  "created_at": "2026-12-07T16:16:10.466882+00:00",
+  "source_generated_at": "2026-12-07T16:16:09.131794+00:00",
+  "rows": [
+    {
+      "title": "Atlas chmur",
+      "author": "David Mitchell",
+      "purpose": "purchase",
+      "platforms": {
+        "Audioteka": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:36:25.494072+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "metadata": {}
+        },
+        "Storytel": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:36:21.189662+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "product_bound": false,
+          "proof_checked_at": null,
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "title": "Dzień Szakala",
+      "author": "Frederick Forsyth",
+      "purpose": "purchase",
+      "platforms": {
+        "Audioteka": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:36:51.623775+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "metadata": {}
+        },
+        "Storytel": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:36:47.806133+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "product_bound": false,
+          "proof_checked_at": null,
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "title": "Kredziarz",
+      "author": "C.J. Tudor",
+      "purpose": "purchase",
+      "platforms": {
+        "Audioteka": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:37:26.059786+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "metadata": {}
+        },
+        "Storytel": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:37:17.135746+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "product_bound": false,
+          "proof_checked_at": null,
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "title": "Lot nad kukułczym gniazdem",
+      "author": "Ken Kesey",
+      "purpose": "purchase",
+      "platforms": {
+        "Audioteka": {
+          "status": "paid",
+          "access_verified": true,
+          "completeness": "full",
+          "checked_at": "2026-12-07T15:37:27.202666+00:00",
+          "url": "https://audioteka.com/pl/audiobook/lot-nad-kukulczym-gniazdem/",
+          "price_verified": true,
+          "price_pln": 22.9,
+          "metadata": {}
+        },
+        "Storytel": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:37:42.416610+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "product_bound": false,
+          "proof_checked_at": null,
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "title": "Ostatni brzeg",
+      "author": "Nevil Shute",
+      "purpose": "purchase",
+      "platforms": {
+        "Audioteka": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:38:07.846117+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "metadata": {}
+        },
+        "Storytel": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:38:03.474193+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "product_bound": false,
+          "proof_checked_at": null,
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "title": "Siedem Mieczy. Księga I",
+      "author": "Anthony Ryan",
+      "purpose": "purchase",
+      "platforms": {
+        "Audioteka": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:38:34.075955+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "metadata": {}
+        },
+        "Storytel": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:38:29.587500+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "product_bound": false,
+          "proof_checked_at": null,
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "title": "Wypadek",
+      "author": "Freida McFadden",
+      "purpose": "purchase",
+      "platforms": {
+        "Audioteka": {
+          "status": "paid",
+          "access_verified": true,
+          "completeness": "full",
+          "checked_at": "2026-12-07T15:38:35.081654+00:00",
+          "url": "https://audioteka.com/pl/audiobook/wypadek-czwarta-strona/",
+          "price_verified": true,
+          "price_pln": 22.9,
+          "metadata": {}
+        },
+        "Storytel": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:38:53.034954+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "product_bound": false,
+          "proof_checked_at": null,
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "title": "Miasto Umarłych. Alchemik. Tom 1",
+      "author": "Wasilij Machanienko",
+      "purpose": "candidate",
+      "platforms": {
+        "Audioteka": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:41:08.804768+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "metadata": {}
+        },
+        "Storytel": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:41:17.206861+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "product_bound": false,
+          "proof_checked_at": null,
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "title": "Śladami utraconego życia",
+      "author": "Katarzyna Wolwowicz",
+      "purpose": "candidate",
+      "platforms": {
+        "Audioteka": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:41:29.749230+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "metadata": {}
+        },
+        "Storytel": {
+          "status": "subscription",
+          "access_verified": true,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:41:30.727012+00:00",
+          "url": "https://www.storytel.com/pl/books/%C5%9Bladami-utraconego-%C5%BCycia-15086264",
+          "price_verified": false,
+          "price_pln": null,
+          "product_bound": true,
+          "proof_checked_at": "2026-12-07T15:41:30.926518+00:00",
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "title": "Prosta sprawa",
+      "author": "Wojciech Chmielarz",
+      "purpose": "candidate",
+      "platforms": {
+        "Audioteka": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:41:44.436552+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "metadata": {}
+        },
+        "Storytel": {
+          "status": "subscription",
+          "access_verified": true,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:41:47.007386+00:00",
+          "url": "https://www.storytel.com/pl/books/prosta-sprawa-1037691",
+          "price_verified": false,
+          "price_pln": null,
+          "product_bound": true,
+          "proof_checked_at": "2026-12-07T15:41:47.197712+00:00",
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "title": "Później",
+      "author": "Stephen King",
+      "purpose": "candidate",
+      "platforms": {
+        "Audioteka": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:42:05.539972+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "metadata": {}
+        },
+        "Storytel": {
+          "status": "subscription",
+          "access_verified": true,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:42:08.582070+00:00",
+          "url": "https://www.storytel.com/pl/books/p%C3%B3%C5%BAniej-15201350",
+          "price_verified": false,
+          "price_pln": null,
+          "product_bound": true,
+          "proof_checked_at": "2026-12-07T15:42:08.765708+00:00",
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "title": "Planeta czerwonych oczu",
+      "author": "Michał Podgórski",
+      "purpose": "candidate",
+      "platforms": {
+        "Audioteka": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:42:19.202554+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "metadata": {}
+        },
+        "Storytel": {
+          "status": "subscription",
+          "access_verified": true,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:42:19.989575+00:00",
+          "url": "https://www.storytel.com/pl/books/planeta-czerwonych-oczu-14117568",
+          "price_verified": false,
+          "price_pln": null,
+          "product_bound": true,
+          "proof_checked_at": "2026-12-07T15:42:20.163942+00:00",
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "title": "Wiedźma",
+      "author": "Katarzyna Berenika Miszczuk, Kata",
+      "purpose": "candidate",
+      "platforms": {
+        "Audioteka": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:43:06.996422+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "metadata": {}
+        },
+        "Storytel": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:43:07.833340+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "product_bound": false,
+          "proof_checked_at": null,
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "title": "Nie oświadczam się",
+      "author": "Wiesław Łuka",
+      "purpose": "candidate",
+      "platforms": {
+        "Audioteka": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:42:48.017149+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "metadata": {}
+        },
+        "Storytel": {
+          "status": "subscription",
+          "access_verified": true,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:42:48.842622+00:00",
+          "url": "https://www.storytel.com/pl/books/nie-o%C5%9Bwiadczam-si%C4%99-1129043",
+          "price_verified": false,
+          "price_pln": null,
+          "product_bound": true,
+          "proof_checked_at": "2026-12-07T15:42:49.026215+00:00",
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "title": "Kulawe konie. Slough House. Tom 1",
+      "author": "Mick Herron",
+      "purpose": "candidate",
+      "platforms": {
+        "Audioteka": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:47:23.766042+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "metadata": {}
+        },
+        "Storytel": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:47:58.046009+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "product_bound": false,
+          "proof_checked_at": null,
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "title": "Harry Potter i Kamień Filozoficzny",
+      "author": "J.K. Rowling",
+      "purpose": "candidate",
+      "platforms": {
+        "Audioteka": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:42:32.535823+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "metadata": {}
+        },
+        "Storytel": {
+          "status": "subscription",
+          "access_verified": true,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:42:35.199708+00:00",
+          "url": "https://www.storytel.com/pl/books/harry-potter-i-kamie%C5%84-filozoficzny-254416",
+          "price_verified": false,
+          "price_pln": null,
+          "product_bound": true,
+          "proof_checked_at": "2026-12-07T15:42:35.538308+00:00",
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "title": "Głębia",
+      "author": "Artur Kurasiński, Maciej Ziółkowski",
+      "purpose": "candidate",
+      "platforms": {
+        "Audioteka": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:43:41.407791+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "metadata": {}
+        },
+        "Storytel": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:43:51.618738+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "product_bound": false,
+          "proof_checked_at": null,
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "title": "Rubikon",
+      "author": "Tomasz Kieres",
+      "purpose": "candidate",
+      "platforms": {
+        "Audioteka": {
+          "status": "club",
+          "access_verified": true,
+          "completeness": "full",
+          "checked_at": "2026-12-07T15:43:57.377799+00:00",
+          "url": "https://audioteka.com/pl/audiobook/rubikon/",
+          "price_verified": true,
+          "price_pln": 22.9,
+          "metadata": {}
+        },
+        "Storytel": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": null,
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "product_bound": false,
+          "proof_checked_at": null,
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "title": "Sądny dzień Carla",
+      "author": "Matthew Dinniman",
+      "purpose": "candidate",
+      "platforms": {
+        "Audioteka": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:45:41.406761+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "metadata": {}
+        },
+        "Storytel": {
+          "status": "subscription",
+          "access_verified": true,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:45:42.344905+00:00",
+          "url": "https://www.storytel.com/pl/books/s%C4%85dny-dzie%C5%84-carla-15451043",
+          "price_verified": false,
+          "price_pln": null,
+          "product_bound": true,
+          "proof_checked_at": "2026-12-07T15:45:42.546252+00:00",
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "title": "Świat Przeistoczonych. Tom 1. Bez prawa do błędu",
+      "author": "Wasilij Machanienko",
+      "purpose": "candidate",
+      "platforms": {
+        "Audioteka": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:44:14.160687+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "metadata": {}
+        },
+        "Storytel": {
+          "status": "subscription",
+          "access_verified": true,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:44:16.859263+00:00",
+          "url": "https://www.storytel.com/pl/books/%C5%9Bwiat-przeistoczonych-tom-1-bez-prawa-do-b%C5%82%C4%99du-2809145",
+          "price_verified": false,
+          "price_pln": null,
+          "product_bound": true,
+          "proof_checked_at": "2026-12-07T15:44:17.193834+00:00",
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "title": "Carrie",
+      "author": "Stephen King",
+      "purpose": "candidate",
+      "platforms": {
+        "Audioteka": {
+          "status": "paid",
+          "access_verified": true,
+          "completeness": "full",
+          "checked_at": "2026-12-07T15:44:18.048341+00:00",
+          "url": "https://audioteka.com/pl/audiobook/carrie/",
+          "price_verified": true,
+          "price_pln": 22.9,
+          "metadata": {}
+        },
+        "Storytel": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:44:29.307722+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "product_bound": false,
+          "proof_checked_at": null,
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "title": "Harry Potter i Czara Ognia",
+      "author": "J.K. Rowling",
+      "purpose": "candidate",
+      "platforms": {
+        "Audioteka": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:44:42.215437+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "metadata": {}
+        },
+        "Storytel": {
+          "status": "subscription",
+          "access_verified": true,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:44:45.118014+00:00",
+          "url": "https://www.storytel.com/pl/books/harry-potter-i-czara-ognia-254419",
+          "price_verified": false,
+          "price_pln": null,
+          "product_bound": true,
+          "proof_checked_at": "2026-12-07T15:44:45.318542+00:00",
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "title": "Dungeon Crawler Carl",
+      "author": "Matthew Dinniman",
+      "purpose": "candidate",
+      "platforms": {
+        "Audioteka": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:43:21.322730+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "metadata": {}
+        },
+        "Storytel": {
+          "status": "subscription",
+          "access_verified": true,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:43:22.122369+00:00",
+          "url": "https://www.storytel.com/pl/books/dungeon-crawler-carl-14091099",
+          "price_verified": false,
+          "price_pln": null,
+          "product_bound": true,
+          "proof_checked_at": "2026-12-07T15:43:22.303226+00:00",
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "title": "Jego piękna żona",
+      "author": "Loreth Anne White",
+      "purpose": "candidate",
+      "platforms": {
+        "Audioteka": {
+          "status": "paid",
+          "access_verified": true,
+          "completeness": "full",
+          "checked_at": "2026-12-07T15:44:52.002793+00:00",
+          "url": "https://audioteka.com/pl/audiobook/jego-piekna-zona/",
+          "price_verified": true,
+          "price_pln": 22.9,
+          "metadata": {}
+        },
+        "Storytel": {
+          "status": "subscription",
+          "access_verified": true,
+          "completeness": "full",
+          "checked_at": "2026-12-07T15:44:52.878212+00:00",
+          "url": "https://www.storytel.com/pl/books/jego-pi%C4%99kna-%C5%BCona-15217316",
+          "price_verified": false,
+          "price_pln": null,
+          "product_bound": true,
+          "proof_checked_at": "2026-12-07T15:44:53.052290+00:00",
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "title": "Kocham cię, zrób mi przelew. Historie o miłości, która kosztowała miliony, zdrowie, a nawet życie",
+      "author": "Klaudia Ziółkowska",
+      "purpose": "candidate",
+      "platforms": {
+        "Audioteka": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:45:03.734374+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "metadata": {}
+        },
+        "Storytel": {
+          "status": "subscription",
+          "access_verified": true,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:45:04.530528+00:00",
+          "url": "https://www.storytel.com/pl/books/kocham-ci%C4%99-zr%C3%B3b-mi-przelew-historie-o-mi%C5%82o%C5%9Bci-kt%C3%B3ra-kosztowa%C5%82a-miliony-zdrowie-a-nawet-%C5%BCycie-15113305",
+          "price_verified": false,
+          "price_pln": null,
+          "product_bound": true,
+          "proof_checked_at": "2026-12-07T15:45:04.746618+00:00",
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "title": "Kolonia. Nowe wieki ciemne. Tom 1. Część 1",
+      "author": "Max Kidruk",
+      "purpose": "candidate",
+      "platforms": {
+        "Audioteka": {
+          "status": "club",
+          "access_verified": true,
+          "completeness": "full",
+          "checked_at": "2026-12-07T15:44:46.182119+00:00",
+          "url": "https://audioteka.com/pl/audiobook/kolonia-nowe-wieki-ciemne-tom-1-czesc-1/",
+          "price_verified": true,
+          "price_pln": 22.9,
+          "metadata": {}
+        },
+        "Storytel": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": null,
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "product_bound": false,
+          "proof_checked_at": null,
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "title": "Harry Potter i Zakon Feniksa",
+      "author": "J.K. Rowling",
+      "purpose": "candidate",
+      "platforms": {
+        "Audioteka": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:45:20.569242+00:00",
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "metadata": {}
+        },
+        "Storytel": {
+          "status": "subscription",
+          "access_verified": true,
+          "completeness": "unknown",
+          "checked_at": "2026-12-07T15:45:23.372114+00:00",
+          "url": "https://www.storytel.com/pl/books/harry-potter-i-zakon-feniksa-254422",
+          "price_verified": false,
+          "price_pln": null,
+          "product_bound": true,
+          "proof_checked_at": "2026-12-07T15:45:23.696482+00:00",
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "title": "Zagłada 2029",
+      "author": "Radosław Pydyś",
+      "purpose": "candidate",
+      "platforms": {
+        "Audioteka": {
+          "status": "club",
+          "access_verified": true,
+          "completeness": "full",
+          "checked_at": "2026-12-07T15:45:30.526320+00:00",
+          "url": "https://audioteka.com/pl/audiobook/zaglada-2029/",
+          "price_verified": true,
+          "price_pln": 22.9,
+          "metadata": {}
+        },
+        "Storytel": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": null,
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "product_bound": false,
+          "proof_checked_at": null,
+          "metadata": {}
+        }
+      }
+    },
+    {
+      "title": "Złamany mistrz. Tryb hardkor. Tom 1",
+      "author": "Michał Zientek",
+      "purpose": "candidate",
+      "platforms": {
+        "Audioteka": {
+          "status": "club",
+          "access_verified": true,
+          "completeness": "full",
+          "checked_at": "2026-12-07T15:43:58.376886+00:00",
+          "url": "https://audioteka.com/pl/audiobook/zlamany-mistrz-tryb-hardkor-tom-1/",
+          "price_verified": true,
+          "price_pln": 22.9,
+          "metadata": {}
+        },
+        "Storytel": {
+          "status": "unknown",
+          "access_verified": false,
+          "completeness": "unknown",
+          "checked_at": null,
+          "url": null,
+          "price_verified": false,
+          "price_pln": null,
+          "product_bound": false,
+          "proof_checked_at": null,
+          "metadata": {}
+        }
+      }
+    }
+  ],
+  "note": "RC6 TEST; publiczne obserwacje kart, nie dostęp na koncie. Nie importować jako raport produkcyjny.",
+  "sha256": "c724fa01d7db9ec90bf19cf9f52f6f8063e88804b17036099f1c97f61a143c87"
+}
